@@ -1,2 +1,6 @@
 # My-investment
 streamlit pandas yfinance bcrypt
+streamlit
+pandas
+yfinance
+bcrypt
